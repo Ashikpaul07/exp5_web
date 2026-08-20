@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gaming Community Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>🎮 GAMING COMMUNITY HUB</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#games">Games</a>
+            <a href="#events">Events</a>
+            <a href="#join">Join Community</a>
+        </nav>
+    </header>
+
+
+    <!-- HOME -->
+    <section class="hero" id="home">
+
+        <h2>Welcome, Gamer!</h2>
+
+        <p id="welcomeText">
+            Connect, compete and conquer with gamers around the world.
+        </p>
+
+        <button onclick="changeWelcome()">
+            Change Welcome Message
+        </button>
+
+        <button onclick="toggleTheme()">
+            Toggle Theme
+        </button>
+
+    </section>
+
+
+    <!-- GAMES -->
+    <section class="container" id="games">
+
+        <h2 class="section-title">🎯 Popular Games</h2>
+
+        <div class="games">
+
+            <div class="game-card"
+                onmouseover="mouseOverGame(this)"
+                onmouseout="mouseOutGame(this)">
+
+                <div class="game-icon">🔫</div>
+
+                <h3>Valorant</h3>
+
+                <p>
+                    Tactical FPS game with competitive gameplay.
+                </p>
+
+                <button onclick="selectGame('Valorant')">
+                    Select Game
+                </button>
+
+            </div>
+
+
+            <div class="game-card"
+                onmouseover="mouseOverGame(this)"
+                onmouseout="mouseOutGame(this)">
+
+                <div class="game-icon">🏆</div>
+
+                <h3>BGMI</h3>
+
+                <p>
+                    Battle Royale action with exciting matches.
+                </p>
+
+                <button onclick="selectGame('BGMI')">
+                    Select Game
+                </button>
+
+            </div>
+
+
+            <div class="game-card"
+                onmouseover="mouseOverGame(this)"
+                onmouseout="mouseOutGame(this)">
+
+                <div class="game-icon">⚔️</div>
+
+                <h3>Free Fire</h3>
+
+                <p>
+                    Fast-paced survival battle royale game.
+                </p>
+
+                <button onclick="selectGame('Free Fire')">
+                    Select Game
+                </button>
+
+            </div>
+
+
+            <div class="game-card"
+                onmouseover="mouseOverGame(this)"
+                onmouseout="mouseOutGame(this)">
+
+                <div class="game-icon">🚗</div>
+
+                <h3>GTA V</h3>
+
+                <p>
+                    Open-world action and adventure experience.
+                </p>
+
+                <button onclick="selectGame('GTA V')">
+                    Select Game
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div class="event-box">
+
+            <h3>Selected Game</h3>
+
+            <p id="selectedGame">
+                No game selected
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- COMMUNITY STATISTICS -->
+    <section class="container">
+
+        <h2 class="section-title">
+            📊 Community Statistics
+        </h2>
+
+        <div class="stats">
+
+            <div class="stat">
+                <h3 id="players">1250</h3>
+                <p>Active Players</p>
+            </div>
+
+            <div class="stat">
+                <h3>25</h3>
+                <p>Tournaments</p>
+            </div>
+
+            <div class="stat">
+                <h3>48</h3>
+                <p>Gaming Teams</p>
+            </div>
+
+            <div class="stat">
+                <h3>120</h3>
+                <p>Daily Matches</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- EVENTS -->
+    <section class="container" id="events">
+
+        <h2 class="section-title">
+            🎮 Gaming Events
+        </h2>
+
+        <div class="event-box">
+
+            <h3>Weekend Gaming Tournament</h3>
+
+            <p>
+                Join our upcoming community tournament
+                and compete with other players.
+            </p>
+
+            <button onclick="registerEvent()">
+                Register for Tournament
+            </button>
+
+            <p id="eventText">
+                Registration is open!
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- JOIN COMMUNITY -->
+    <section class="container" id="join">
+
+        <h2 class="section-title">
+            👤 Join the Gaming Community
+        </h2>
+
+        <div class="form-section">
+
+            <form id="gamingForm">
+
+                <div class="form-group">
+
+                    <label for="playerName">
+                        Gamer Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="playerName"
+                        placeholder="Enter your gamer name"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="email">
+                        Email
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="favoriteGame">
+                        Favorite Game
+                    </label>
+
+                    <select id="favoriteGame">
+
+                        <option value="Valorant">
+                            Valorant
+                        </option>
+
+                        <option value="BGMI">
+                            BGMI
+                        </option>
+
+                        <option value="Free Fire">
+                            Free Fire
+                        </option>
+
+                        <option value="GTA V">
+                            GTA V
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <button type="submit">
+                    Join Community
+                </button>
+
+            </form>
+
+            <p id="message"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- KEYBOARD EVENT -->
+    <section class="container">
+
+        <h2 class="section-title">
+            ⌨️ Keyboard Event
+        </h2>
+
+        <div class="keyboard">
+
+            <p>
+                Press any key on your keyboard.
+            </p>
+
+            <p id="keyOutput">
+                Waiting for a key...
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>© 2026 Gaming Community Hub</p>
+
+        <p>
+            HTML | CSS | JavaScript DOM Events
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
